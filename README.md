@@ -1,20 +1,8 @@
-![DENI • Roleplay plugins](deni-header.jpg)
+<p align="center"><img src="worlds.jpg" width="100%" alt="DENI · Roleplay Plugins"></p>
+<p align="center">Создаю плагины для Tavo, Glaze и SillyTavern</p>
 
-Привет, я Дени ✨ Делаю плагины для **Tavo, Glaze и SillyTavern**. Люблю длинные ролевые, в которых у давнего обещания есть последствия, а к балу можно полвечера выбирать платье. Так и появились два моих проекта.
+<a href="https://github.com/denili1518-del/ISEKAI-SYSTEM-ST"><picture><source media="(max-width: 600px)" srcset="isekai-mobile.png"><img src="isekai.png" width="100%" alt="ISEKAI SYSTEM · Сюжет, задания и отношения · Tavo, Glaze, SillyTavern"></picture></a>
 
-### 🔮 [ISEKAI SYSTEM](https://github.com/denili1518-del/ISEKAI-SYSTEM-ST)
+<a href="https://hub.tavoai.dev/plugins/package/deni.maison"><picture><source media="(max-width: 600px)" srcset="atelier-mobile.png"><img src="atelier.png" width="100%" alt="ATELIER · Гардероб для ролевых игр · Tavo, Glaze"></picture></a>
 
-Кто из персонажей тебе доверяет? Какие задания остались с прошлой главы? Что случилось за кадром? ISEKAI помогает следить за историей, а с Астрой можно обсудить её в отдельном чате.
-
-[Установка в SillyTavern](https://github.com/denili1518-del/ISEKAI-SYSTEM-ST#установка-в-sillytavern) · [Версия для Tavo](https://hub.tavoai.dev/plugins)
-
-### 🪞 ATELIER
-
-Гардероб для ролевых в Tavo и Glaze. Можно собрать образ по деталям, добавить свои каталоги и сохранить любимые сочетания. Когда переоденешь персонажа, модель узнает, что на нём сейчас.
-
-[Найти ATELIER в TavoHub](https://hub.tavoai.dev/plugins)
-
----
-
-💌 [Мой Telegram](https://t.me/deniloveai) · Здесь я показываю, что делаю, делюсь пресетами и публикую обновления.
-
+<p align="center"><a href="https://t.me/deniloveai"><img src="Telegram.png" width="132" alt="Telegram"></a> &nbsp; <a href="https://discord.com/channels/710734217310371901/710735402499178516"><img src="Discord.png" width="132" alt="Discord"></a></p>
