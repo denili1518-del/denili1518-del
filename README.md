@@ -1,16 +1,20 @@
-## Hi there 👋
+![DENI • Roleplay plugins](deni-header.jpg)
 
-<!--
-**denili1518-del/denili1518-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Привет, я Дени ✨ Делаю плагины для **Tavo, Glaze и SillyTavern**. Люблю длинные ролевые, в которых у давнего обещания есть последствия, а к балу можно полвечера выбирать платье. Так и появились два моих проекта.
 
-Here are some ideas to get you started:
+### 🔮 [ISEKAI SYSTEM](https://github.com/denili1518-del/ISEKAI-SYSTEM-ST)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Кто из персонажей тебе доверяет? Какие задания остались с прошлой главы? Что случилось за кадром? ISEKAI помогает следить за историей, а с Астрой можно обсудить её в отдельном чате.
+
+[Установка в SillyTavern](https://github.com/denili1518-del/ISEKAI-SYSTEM-ST#установка-в-sillytavern) · [Версия для Tavo](https://hub.tavoai.dev/plugins)
+
+### 🪞 ATELIER
+
+Гардероб для ролевых в Tavo и Glaze. Можно собрать образ по деталям, добавить свои каталоги и сохранить любимые сочетания. Когда переоденешь персонажа, модель узнает, что на нём сейчас.
+
+[Найти ATELIER в TavoHub](https://hub.tavoai.dev/plugins)
+
+---
+
+💌 [Мой Telegram](https://t.me/deniloveai) · Здесь я показываю, что делаю, делюсь пресетами и публикую обновления.
+
